@@ -1,0 +1,11 @@
+{
+  "cas": "115-07-1",
+  "name": "Propylene",
+  "formula": "C3H6",
+  "molgod_url": "https://molgod.org/molecule/115-07-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23670730",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APropylene-3D-molecular-model-engraved-CAS-115-07-1.stl",
+  "pubchem_cid": 8252,
+  "sha256": "49f1f2117ba4ffda068df77d279f9232639809d35656f2cba8e4509df4d914f8",
+  "license": "CC-BY-SA-4.0"
+}

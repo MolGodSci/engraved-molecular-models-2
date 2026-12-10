@@ -1,0 +1,11 @@
+{
+  "cas": "58-22-0",
+  "name": "Testosterone",
+  "formula": "C19H28O2",
+  "molgod_url": "https://molgod.org/molecule/58-22-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718905",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATestosterone-3D-molecular-model-engraved-CAS-58-22-0.stl",
+  "pubchem_cid": 6013,
+  "sha256": "6e60ba484c6b9539b15c857c24eb9d116e769ad8381129b3b81c312bfae1f94b",
+  "license": "CC-BY-SA-4.0"
+}

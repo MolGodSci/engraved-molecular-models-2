@@ -1,0 +1,11 @@
+{
+  "cas": "51-41-2",
+  "name": "Norepinephrine",
+  "formula": "C8H11NO3",
+  "molgod_url": "https://molgod.org/molecule/51-41-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718723",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ANorepinephrine-3D-molecular-model-engraved-CAS-51-41-2.stl",
+  "pubchem_cid": 439260,
+  "sha256": "cabac07a5939279cca007f3c15fe5cf34577daaf6a7c5f95d4cf6838ac512c60",
+  "license": "CC-BY-SA-4.0"
+}

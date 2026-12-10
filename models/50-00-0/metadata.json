@@ -1,0 +1,11 @@
+{
+  "cas": "50-00-0",
+  "name": "Formaldehyde",
+  "formula": "CH2O",
+  "molgod_url": "https://molgod.org/molecule/50-00-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23689864",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AFormaldehyde-3D-molecular-model-engraved-CAS-50-00-0.stl",
+  "pubchem_cid": 712,
+  "sha256": "97b972da6507b1a5e61011c2ba93c88333d81d13ee1a3a9ef2b505f1432345f5",
+  "license": "CC-BY-SA-4.0"
+}
