@@ -1,0 +1,11 @@
+{
+  "cas": "103-82-2",
+  "name": "Phenylacetic Acid",
+  "formula": "C8H8O2",
+  "molgod_url": "https://molgod.org/molecule/103-82-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629939",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APhenylacetic_Acid-3D-molecular-model-engraved-CAS-103-82-2.stl",
+  "pubchem_cid": 999,
+  "sha256": "d8f0eef357ced2a60ff7df6c1ef094110456b426b39095dec22a2e06c017ad43",
+  "license": "CC-BY-SA-4.0"
+}

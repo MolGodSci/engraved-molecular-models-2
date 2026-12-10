@@ -1,0 +1,11 @@
+{
+  "cas": "103-53-7",
+  "name": "Phenethyl Cinnamate",
+  "formula": "C17H16O2",
+  "molgod_url": "https://molgod.org/molecule/103-53-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629884",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APhenethyl_Cinnamate-3D-molecular-model-engraved-CAS-103-53-7.stl",
+  "pubchem_cid": 5369459,
+  "sha256": "826b3440317ab720eb978d0d99c9b9c668f223621387998c619bc5f4f5c45d6d",
+  "license": "CC-BY-SA-4.0"
+}

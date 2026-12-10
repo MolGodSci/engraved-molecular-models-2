@@ -1,0 +1,11 @@
+{
+  "cas": "103-44-6",
+  "name": "2-Ethylhexyl vinyl ether",
+  "formula": "C10H20O",
+  "molgod_url": "https://molgod.org/molecule/103-44-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629862",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Ethylhexyl_vinyl_ether-3D-molecular-model-engraved-CAS-103-44-6.stl",
+  "pubchem_cid": 61004,
+  "sha256": "e9d9d3228ecc66f809ee722c337ccdeccbb2e3cc645a5de7df579d5679f29631",
+  "license": "CC-BY-SA-4.0"
+}

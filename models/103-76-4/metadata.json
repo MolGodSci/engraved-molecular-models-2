@@ -1,0 +1,11 @@
+{
+  "cas": "103-76-4",
+  "name": "1-(2-Hydroxyethyl)piperazine",
+  "formula": "C6H14N2O",
+  "molgod_url": "https://molgod.org/molecule/103-76-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629922",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-%282-Hydroxyethyl%29piperazine-3D-molecular-model-engraved-CAS-103-76-4.stl",
+  "pubchem_cid": 7677,
+  "sha256": "fb8e19b8e9407004dab43284fbc8f616efb505a56ac52cce19afae17baeb04ec",
+  "license": "CC-BY-SA-4.0"
+}
