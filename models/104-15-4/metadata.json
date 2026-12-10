@@ -1,0 +1,11 @@
+{
+  "cas": "104-15-4",
+  "name": "P-Toluenesulfonic acid",
+  "formula": "C7H8O3S",
+  "molgod_url": "https://molgod.org/molecule/104-15-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23670692",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AP-Toluenesulfonic_acid-3D-molecular-model-engraved-CAS-104-15-4.stl",
+  "pubchem_cid": 6101,
+  "sha256": "258b1f59c2d42094d4922fdd21ea9e801c82707ad71cbebe0573696edaf30864",
+  "license": "CC-BY-SA-4.0"
+}

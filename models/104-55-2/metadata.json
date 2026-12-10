@@ -1,0 +1,11 @@
+{
+  "cas": "104-55-2",
+  "name": "Cinnamaldehyde",
+  "formula": "C9H8O",
+  "molgod_url": "https://molgod.org/molecule/104-55-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23670702",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ACinnamaldehyde-3D-molecular-model-engraved-CAS-104-55-2.stl",
+  "pubchem_cid": 637511,
+  "sha256": "e02725f43ee96e54e36f6a773f5be11c8a0456765779f975f8f6fc4329bd8b60",
+  "license": "CC-BY-SA-4.0"
+}

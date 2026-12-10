@@ -1,0 +1,11 @@
+{
+  "cas": "104-76-7",
+  "name": "2-Ethylhexanol",
+  "formula": "C8H18O",
+  "molgod_url": "https://molgod.org/molecule/104-76-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23670716",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Ethylhexanol-3D-molecular-model-engraved-CAS-104-76-7.stl",
+  "pubchem_cid": 7720,
+  "sha256": "6c9bdbb29219ad426de88f59a8b20c2f089eb3ca1fb54596d323914a0df9fb53",
+  "license": "CC-BY-SA-4.0"
+}
