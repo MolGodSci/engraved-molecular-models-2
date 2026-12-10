@@ -1,0 +1,11 @@
+{
+  "cas": "73-31-4",
+  "name": "Melatonin",
+  "formula": "C13H16N2O2",
+  "molgod_url": "https://molgod.org/molecule/73-31-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718956",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMelatonin-3D-molecular-model-engraved-CAS-73-31-4.stl",
+  "pubchem_cid": 896,
+  "sha256": "59d03840bb0e7133aa9dc690332cb1a03bf82c2bb15e2a7fa3cc4a4db8785535",
+  "license": "CC-BY-SA-4.0"
+}

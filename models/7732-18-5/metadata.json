@@ -1,0 +1,11 @@
+{
+  "cas": "7732-18-5",
+  "name": "Water",
+  "formula": "H2O",
+  "molgod_url": "https://molgod.org/molecule/7732-18-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23751921",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AWater-3D-molecular-model-engraved-CAS-7732-18-5.stl",
+  "pubchem_cid": 962,
+  "sha256": "411de37b3a4b46e1ab07c15eb25b0c4a086e74fcd6bdb528f846aede85876d3e",
+  "license": "CC-BY-SA-4.0"
+}

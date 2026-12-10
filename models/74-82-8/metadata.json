@@ -1,0 +1,11 @@
+{
+  "cas": "74-82-8",
+  "name": "Methane",
+  "formula": "CH4",
+  "molgod_url": "https://molgod.org/molecule/74-82-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23718987",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethane-3D-molecular-model-engraved-CAS-74-82-8.stl",
+  "pubchem_cid": 297,
+  "sha256": "b22e0153570f05d95c1a2fdd84d68ed8b6a0eaa58b6f460df863aa207c868af7",
+  "license": "CC-BY-SA-4.0"
+}

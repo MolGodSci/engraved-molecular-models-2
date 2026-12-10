@@ -1,0 +1,11 @@
+{
+  "cas": "108-31-6",
+  "name": "Maleic Anhydride",
+  "formula": "C4H2O3",
+  "molgod_url": "https://molgod.org/molecule/108-31-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23838103",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMaleic_Anhydride-3D-molecular-model-engraved-CAS-108-31-6.stl",
+  "pubchem_cid": 7923,
+  "sha256": "2357423329258ab32a3de23e894e4d01492051a749e47b1033c3afa3e61f1e19",
+  "license": "CC-BY-SA-4.0"
+}

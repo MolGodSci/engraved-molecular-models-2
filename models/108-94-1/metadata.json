@@ -1,0 +1,11 @@
+{
+  "cas": "108-94-1",
+  "name": "Cyclohexanone",
+  "formula": "C6H10O",
+  "molgod_url": "https://molgod.org/molecule/108-94-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23838110",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ACyclohexanone-3D-molecular-model-engraved-CAS-108-94-1.stl",
+  "pubchem_cid": 7967,
+  "sha256": "b7b1624b8936cdcfdea7faf204da49ec3b989fdd6a89a1d40b9abf9b39d5dc01",
+  "license": "CC-BY-SA-4.0"
+}

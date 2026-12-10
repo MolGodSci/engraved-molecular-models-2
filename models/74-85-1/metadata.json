@@ -1,0 +1,11 @@
+{
+  "cas": "74-85-1",
+  "name": "Ethylene",
+  "formula": "C2H4",
+  "molgod_url": "https://molgod.org/molecule/74-85-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23751913",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthylene-3D-molecular-model-engraved-CAS-74-85-1.stl",
+  "pubchem_cid": 6325,
+  "sha256": "c3795ba9de5ddc3f6ac387103864bf4912398d76326cdb3abe999036e7a5f565",
+  "license": "CC-BY-SA-4.0"
+}
