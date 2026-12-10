@@ -1,0 +1,11 @@
+{
+  "cas": "102-52-3",
+  "name": "Tetramethoxypropane",
+  "formula": "C7H16O4",
+  "molgod_url": "https://molgod.org/molecule/102-52-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586688",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATetramethoxypropane-3D-molecular-model-engraved-CAS-102-52-3.stl",
+  "pubchem_cid": 66019,
+  "sha256": "2ce38205e98e1396ce75c5960298f7fe7767ca91d399a0966e38e43088c2908f",
+  "license": "CC-BY-SA-4.0"
+}

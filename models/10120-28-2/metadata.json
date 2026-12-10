@@ -1,0 +1,11 @@
+{
+  "cas": "10120-28-2",
+  "name": "(2H14)Methylcyclohexane",
+  "formula": "C7H14",
+  "molgod_url": "https://molgod.org/molecule/10120-28-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586676",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A%282H14%29Methylcyclohexane-3D-molecular-model-engraved-CAS-10120-28-2.stl",
+  "pubchem_cid": 524602,
+  "sha256": "1168ee0a61692c0f29c2853285f59095539cfaf1bdc3bf5d6c54d8ddee6b8118",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "1011-40-1",
+  "name": "2-Phenyl-1,3-thiazole-5-carbaldehyde",
+  "formula": "C10H7NOS",
+  "molgod_url": "https://molgod.org/molecule/1011-40-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586655",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Phenyl-1%2C3-thiazole-5-carbaldehyde-3D-molecular-model-engraved-CAS-1011-40-1.stl",
+  "pubchem_cid": 2763706,
+  "sha256": "22081e676f11202784ea009f23389f6b6268d0a6b3b97e38e2a3df5de64bad16",
+  "license": "CC-BY-SA-4.0"
+}

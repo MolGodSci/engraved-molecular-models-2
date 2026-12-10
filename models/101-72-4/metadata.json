@@ -1,0 +1,11 @@
+{
+  "cas": "101-72-4",
+  "name": "N-isopropyl-N'-phenyl-p-phenylenediamine",
+  "formula": "C15H18N2",
+  "molgod_url": "https://molgod.org/molecule/101-72-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23585791",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AN-isopropyl-N%27-phenyl-p-phenylenediamine-3D-molecular-model-engraved-CAS-101-72-4.stl",
+  "pubchem_cid": 7573,
+  "sha256": "44cf6fa2c826804aa411296a629e98d5ab07255adde3ca9690d671e269d85e83",
+  "license": "CC-BY-SA-4.0"
+}
