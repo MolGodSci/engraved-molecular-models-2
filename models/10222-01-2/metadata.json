@@ -1,0 +1,11 @@
+{
+  "cas": "10222-01-2",
+  "name": "2,2-Dibromo-3-nitrilopropionamide",
+  "formula": "C3H2Br2N2O",
+  "molgod_url": "https://molgod.org/molecule/10222-01-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586728",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2%2C2-Dibromo-3-nitrilopropionamide-3D-molecular-model-engraved-CAS-10222-01-2.stl",
+  "pubchem_cid": 25059,
+  "sha256": "6f32416b1b41ca35052595d8048ec5bb98f0653fa6a9deff18a6b73cf3094735",
+  "license": "CC-BY-SA-4.0"
+}

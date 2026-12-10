@@ -1,0 +1,11 @@
+{
+  "cas": "102-71-6",
+  "name": "Triethanolamine",
+  "formula": "C6H15NO3",
+  "molgod_url": "https://molgod.org/molecule/102-71-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586700",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATriethanolamine-3D-molecular-model-engraved-CAS-102-71-6.stl",
+  "pubchem_cid": 7618,
+  "sha256": "05b651e02975770205555c7979408553eb7dcaec8ef7e921f3d90cd9d2553ef2",
+  "license": "CC-BY-SA-4.0"
+}

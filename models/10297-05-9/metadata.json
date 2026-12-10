@@ -1,0 +1,11 @@
+{
+  "cas": "10297-05-9",
+  "name": "1-Chloro-4-iodobutane",
+  "formula": "C4H8ClI",
+  "molgod_url": "https://molgod.org/molecule/10297-05-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23619818",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Chloro-4-iodobutane-3D-molecular-model-engraved-CAS-10297-05-9.stl",
+  "pubchem_cid": 82527,
+  "sha256": "22a854d6f9cadd6c4b8ab1ab8d53d0700fcd2921b6381501052fe7230f957c13",
+  "license": "CC-BY-SA-4.0"
+}

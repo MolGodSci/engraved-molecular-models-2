@@ -1,0 +1,11 @@
+{
+  "cas": "10298-80-3",
+  "name": "4-Chloro-3-nitroanisole",
+  "formula": "C7H6ClNO3",
+  "molgod_url": "https://molgod.org/molecule/10298-80-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629773",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-Chloro-3-nitroanisole-3D-molecular-model-engraved-CAS-10298-80-3.stl",
+  "pubchem_cid": 25140,
+  "sha256": "c6031c3512f9cd68d59bf5515c541065c641ab75ae831ce178b671270ce472c2",
+  "license": "CC-BY-SA-4.0"
+}

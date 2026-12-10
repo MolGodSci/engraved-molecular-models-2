@@ -1,0 +1,11 @@
+{
+  "cas": "102830-75-1",
+  "name": "3-Bromo-5-chloro-2-methoxypyridine",
+  "formula": "C6H5BrClNO",
+  "molgod_url": "https://molgod.org/molecule/102830-75-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23586744",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3-Bromo-5-chloro-2-methoxypyridine-3D-molecular-model-engraved-CAS-102830-75-1.stl",
+  "pubchem_cid": 13567751,
+  "sha256": "99c992e17b5c7947db9dc9b5cc34d9b36039779cc05d6b9834e706de989dd5fd",
+  "license": "CC-BY-SA-4.0"
+}

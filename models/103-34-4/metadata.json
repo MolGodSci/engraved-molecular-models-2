@@ -1,0 +1,11 @@
+{
+  "cas": "103-34-4",
+  "name": "Dtdm",
+  "formula": "C8H16N2O2S2",
+  "molgod_url": "https://molgod.org/molecule/103-34-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23629812",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADtdm-3D-molecular-model-engraved-CAS-103-34-4.stl",
+  "pubchem_cid": 7648,
+  "sha256": "20350ff7e60dca410f653197fc052a0ae01141f722defa409dd8d4424b36dde9",
+  "license": "CC-BY-SA-4.0"
+}
