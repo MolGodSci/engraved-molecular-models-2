@@ -1,0 +1,11 @@
+{
+  "cas": "60-24-2",
+  "name": "2-Mercaptoethanol",
+  "formula": "C2H6OS",
+  "molgod_url": "https://molgod.org/molecule/60-24-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969909",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Mercaptoethanol-3D-molecular-model-engraved-CAS-60-24-2.stl",
+  "pubchem_cid": 1567,
+  "sha256": "235a9518ea0f56a9b24ccd2e5ada66f773cc9e954850783a11afad68a04861dd",
+  "license": "CC-BY-SA-4.0"
+}

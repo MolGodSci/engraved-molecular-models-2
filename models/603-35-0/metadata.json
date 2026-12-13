@@ -1,0 +1,11 @@
+{
+  "cas": "603-35-0",
+  "name": "Triphenylphosphine",
+  "formula": "C18H15P",
+  "molgod_url": "https://molgod.org/molecule/603-35-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969913",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ATriphenylphosphine-3D-molecular-model-engraved-CAS-603-35-0.stl",
+  "pubchem_cid": 11776,
+  "sha256": "b9ccb1bcba7f5f9946576271bcdbb4d05bed6d4716035794392d4e71f755fb23",
+  "license": "CC-BY-SA-4.0"
+}

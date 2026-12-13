@@ -1,0 +1,11 @@
+{
+  "cas": "1569-02-4",
+  "name": "1-Ethoxy-2-propanol",
+  "formula": "C5H12O2",
+  "molgod_url": "https://molgod.org/molecule/1569-02-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23953833",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Ethoxy-2-propanol-3D-molecular-model-engraved-CAS-1569-02-4.stl",
+  "pubchem_cid": 15287,
+  "sha256": "8cb114577f0c4f6bca516ac2365b4705d840605144070598440207c7128afbcd",
+  "license": "CC-BY-SA-4.0"
+}
