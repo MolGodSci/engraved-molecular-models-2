@@ -1,0 +1,11 @@
+{
+  "cas": "126-30-7",
+  "name": "Neopentyl glycol",
+  "formula": "C5H12O2",
+  "molgod_url": "https://molgod.org/molecule/126-30-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23953668",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ANeopentyl_glycol-3D-molecular-model-engraved-CAS-126-30-7.stl",
+  "pubchem_cid": 31344,
+  "sha256": "8554b4c5f50ff7e58b80819a0e550ae37628d1e5d111c7d77aac92aaec70545d",
+  "license": "CC-BY-SA-4.0"
+}

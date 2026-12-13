@@ -1,0 +1,11 @@
+{
+  "cas": "121-91-5",
+  "name": "Isophthalic Acid",
+  "formula": "C8H6O4",
+  "molgod_url": "https://molgod.org/molecule/121-91-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23952396",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AIsophthalic_Acid-3D-molecular-model-engraved-CAS-121-91-5.stl",
+  "pubchem_cid": 8496,
+  "sha256": "4eafa0fd25cbd73c8dc4040a6f4a2ff2902f09911e2d1375cb19e9d38d75af92",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "123-86-4",
+  "name": "Butyl Acetate",
+  "formula": "C6H12O2",
+  "molgod_url": "https://molgod.org/molecule/123-86-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23952904",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AButyl_Acetate-3D-molecular-model-engraved-CAS-123-86-4.stl",
+  "pubchem_cid": 31272,
+  "sha256": "1526a34d22b54d0f4756e93572213681de8ad9384606f54219ec06055d7d6a42",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "56-81-5",
+  "name": "Glycerol",
+  "formula": "C3H8O3",
+  "molgod_url": "https://molgod.org/molecule/56-81-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23838123",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGlycerol-3D-molecular-model-engraved-CAS-56-81-5.stl",
+  "pubchem_cid": 753,
+  "sha256": "24094a9f2640f2f0becc2b5828959bf03890f8ae158bd48bbf7e3b1dde31d9cc",
+  "license": "CC-BY-SA-4.0"
+}

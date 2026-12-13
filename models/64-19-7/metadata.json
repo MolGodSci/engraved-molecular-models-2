@@ -1,0 +1,11 @@
+{
+  "cas": "64-19-7",
+  "name": "Acetic acid",
+  "formula": "C2H4O2",
+  "molgod_url": "https://molgod.org/molecule/64-19-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23850379",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAcetic_acid-3D-molecular-model-engraved-CAS-64-19-7.stl",
+  "pubchem_cid": 176,
+  "sha256": "40483cf73eceaf6bb1d1fb56f746e6e36ec96ca19fbd9b4dfe00472402d8be56",
+  "license": "CC-BY-SA-4.0"
+}

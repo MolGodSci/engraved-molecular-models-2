@@ -1,0 +1,11 @@
+{
+  "cas": "124-18-5",
+  "name": "Decane",
+  "formula": "C10H22",
+  "molgod_url": "https://molgod.org/molecule/124-18-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23953195",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADecane-3D-molecular-model-engraved-CAS-124-18-5.stl",
+  "pubchem_cid": 15600,
+  "sha256": "49b178c7db1c39fc576505b6a524037a8dbb91bb8a44fc8341243a8d413b5137",
+  "license": "CC-BY-SA-4.0"
+}
