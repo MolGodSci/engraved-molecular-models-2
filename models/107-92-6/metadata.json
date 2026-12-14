@@ -1,0 +1,11 @@
+{
+  "cas": "107-92-6",
+  "name": "Butyric Acid",
+  "formula": "C4H8O2",
+  "molgod_url": "https://molgod.org/molecule/107-92-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24068388",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AButyric_Acid-3D-molecular-model-engraved-CAS-107-92-6.stl",
+  "pubchem_cid": 264,
+  "sha256": "62fdc515ddba2a33949412bf8c020240c0d34fea7f7c453b9ec394ad3cd046e2",
+  "license": "CC-BY-SA-4.0"
+}

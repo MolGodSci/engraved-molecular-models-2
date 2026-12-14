@@ -1,0 +1,11 @@
+{
+  "cas": "103-09-3",
+  "name": "2-Ethylhexyl Acetate",
+  "formula": "C10H20O2",
+  "molgod_url": "https://molgod.org/molecule/103-09-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24054181",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Ethylhexyl_Acetate-3D-molecular-model-engraved-CAS-103-09-3.stl",
+  "pubchem_cid": 7635,
+  "sha256": "7c37b6799d6aba5d0411491c9538fef1642e725a76e057e738b7d95447d208b5",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "78-59-1",
+  "name": "Isophorone",
+  "formula": "C9H14O",
+  "molgod_url": "https://molgod.org/molecule/78-59-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24068372",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AIsophorone-3D-molecular-model-engraved-CAS-78-59-1.stl",
+  "pubchem_cid": 6544,
+  "sha256": "342ef04721021d756c9450b1c92621cff13471a3137dc0fd69f7a2fd17ae9232",
+  "license": "CC-BY-SA-4.0"
+}

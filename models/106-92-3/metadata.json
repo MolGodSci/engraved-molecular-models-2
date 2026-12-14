@@ -1,0 +1,11 @@
+{
+  "cas": "106-92-3",
+  "name": "Allyl glycidyl ether",
+  "formula": "C6H10O2",
+  "molgod_url": "https://molgod.org/molecule/106-92-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24054264",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAllyl_glycidyl_ether-3D-molecular-model-engraved-CAS-106-92-3.stl",
+  "pubchem_cid": 7838,
+  "sha256": "ea8731f5223de4e09b63b01c643d176b0feaf81cca7bdec77d6313b4d0fd70ba",
+  "license": "CC-BY-SA-4.0"
+}
