@@ -1,0 +1,11 @@
+{
+  "cas": "75-09-2",
+  "name": "Dichloromethane",
+  "formula": "CH2Cl2",
+  "molgod_url": "https://molgod.org/molecule/75-09-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969927",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADichloromethane-3D-molecular-model-engraved-CAS-75-09-2.stl",
+  "pubchem_cid": 6344,
+  "sha256": "a5b44f6899a776501c993749a42587a3f6f6f69183001be1dbef00c1611fe05b",
+  "license": "CC-BY-SA-4.0"
+}

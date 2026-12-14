@@ -1,0 +1,11 @@
+{
+  "cas": "67-63-0",
+  "name": "Isopropyl alcohol",
+  "formula": "C3H8O",
+  "molgod_url": "https://molgod.org/molecule/67-63-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969921",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AIsopropyl_alcohol-3D-molecular-model-engraved-CAS-67-63-0.stl",
+  "pubchem_cid": 3776,
+  "sha256": "39f80af1b7afeb3af818db13536abf00f042f3db59990fdd6a778bdf9c258fbb",
+  "license": "CC-BY-SA-4.0"
+}

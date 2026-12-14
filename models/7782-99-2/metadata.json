@@ -1,0 +1,11 @@
+{
+  "cas": "7782-99-2",
+  "name": "Sulfurous Acid",
+  "formula": "H2O3S",
+  "molgod_url": "https://molgod.org/molecule/7782-99-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969938",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASulfurous_Acid-3D-molecular-model-engraved-CAS-7782-99-2.stl",
+  "pubchem_cid": 1100,
+  "sha256": "f7d7924cb7424005fd2694861b936436ffe0ac53545381bb76d4fdf9fa337d96",
+  "license": "CC-BY-SA-4.0"
+}

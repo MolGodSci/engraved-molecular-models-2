@@ -1,0 +1,11 @@
+{
+  "cas": "75-75-2",
+  "name": "Methanesulfonic Acid",
+  "formula": "CH4O3S",
+  "molgod_url": "https://molgod.org/molecule/75-75-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969934",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethanesulfonic_Acid-3D-molecular-model-engraved-CAS-75-75-2.stl",
+  "pubchem_cid": 6395,
+  "sha256": "0723be56dbe38a454991390f210c4d2520f60ad82468729550158a53a20ce829",
+  "license": "CC-BY-SA-4.0"
+}

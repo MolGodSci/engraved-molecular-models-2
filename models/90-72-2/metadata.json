@@ -1,0 +1,11 @@
+{
+  "cas": "90-72-2",
+  "name": "2,4,6-Tris((dimethylamino)methyl)phenol",
+  "formula": "C15H27N3O",
+  "molgod_url": "https://molgod.org/molecule/90-72-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23969950",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2%2C4%2C6-Tris%28%28dimethylamino%29methyl%29phenol-3D-molecular-model-engraved-CAS-90-72-2.stl",
+  "pubchem_cid": 7026,
+  "sha256": "a45684328202971ee05808cb3cc756f382e2e4b6540439b0130425d5c5228ea2",
+  "license": "CC-BY-SA-4.0"
+}

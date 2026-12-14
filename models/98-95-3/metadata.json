@@ -1,0 +1,11 @@
+{
+  "cas": "98-95-3",
+  "name": "Nitrobenzene",
+  "formula": "C6H5NO2",
+  "molgod_url": "https://molgod.org/molecule/98-95-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.23998164",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ANitrobenzene-3D-molecular-model-engraved-CAS-98-95-3.stl",
+  "pubchem_cid": 7416,
+  "sha256": "41d6a2c9e27e92481185f9c2f4e6136b14e6aba7ff4984b7a1d720e69abdca41",
+  "license": "CC-BY-SA-4.0"
+}
