@@ -1,0 +1,11 @@
+{
+  "cas": "766-11-0",
+  "name": "5-Bromo-2-fluoropyridine",
+  "formula": "C5H3BrFN",
+  "molgod_url": "https://molgod.org/molecule/766-11-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24126477",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A5-Bromo-2-fluoropyridine-3D-molecular-model-engraved-CAS-766-11-0.stl",
+  "pubchem_cid": 2783168,
+  "sha256": "3a2a02dc724f55221f0308ef7d416c9d975ec9ba9152e5dc9b65b4cedd076840",
+  "license": "CC-BY-SA-4.0"
+}
