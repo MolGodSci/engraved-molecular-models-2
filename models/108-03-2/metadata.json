@@ -1,0 +1,11 @@
+{
+  "cas": "108-03-2",
+  "name": "1-Nitropropane",
+  "formula": "C3H7NO2",
+  "molgod_url": "https://molgod.org/molecule/108-03-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24097808",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Nitropropane-3D-molecular-model-engraved-CAS-108-03-2.stl",
+  "pubchem_cid": 7903,
+  "sha256": "1f919238013d3061bfda1a793bea560e81ee08e2b5dc3173f1adb47a2117e946",
+  "license": "CC-BY-SA-4.0"
+}

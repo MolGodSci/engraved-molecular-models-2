@@ -1,0 +1,11 @@
+{
+  "cas": "301-02-0",
+  "name": "Oleamide",
+  "formula": "C18H35NO",
+  "molgod_url": "https://molgod.org/molecule/301-02-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24068406",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AOleamide-3D-molecular-model-engraved-CAS-301-02-0.stl",
+  "pubchem_cid": 5283387,
+  "sha256": "23d627a1cf3632c59fbbc8c499450d64c629c0f454ea785f6bfbef6e6fa33bfc",
+  "license": "CC-BY-SA-4.0"
+}

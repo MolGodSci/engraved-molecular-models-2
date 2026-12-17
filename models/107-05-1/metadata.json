@@ -1,0 +1,11 @@
+{
+  "cas": "107-05-1",
+  "name": "Allyl chloride",
+  "formula": "C3H5Cl",
+  "molgod_url": "https://molgod.org/molecule/107-05-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24097778",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAllyl_chloride-3D-molecular-model-engraved-CAS-107-05-1.stl",
+  "pubchem_cid": 7850,
+  "sha256": "50319f2dcd9b260104195426f2307341be67bb6eb396f877eff598ef7ef0ee4d",
+  "license": "CC-BY-SA-4.0"
+}
