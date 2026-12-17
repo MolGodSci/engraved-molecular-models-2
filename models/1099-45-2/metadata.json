@@ -1,0 +1,11 @@
+{
+  "cas": "1099-45-2",
+  "name": "Ethyl (triphenylphosphoranylidene)acetate",
+  "formula": "C22H21O2P",
+  "molgod_url": "https://molgod.org/molecule/1099-45-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24111313",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AAcetic_acid%2C_2-%28triphenylphosphoranylidene%29-%2C_ethyl_ester-3D-molecular-model-engraved-CAS-1099-45-2.stl",
+  "pubchem_cid": 70670,
+  "sha256": "c706054397dab28a67cf03bd6d0c5ec61ee56241456606bd65de409f56400632",
+  "license": "CC-BY-SA-4.0"
+}

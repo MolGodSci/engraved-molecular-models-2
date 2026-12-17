@@ -1,0 +1,11 @@
+{
+  "cas": "139-85-5",
+  "name": "3,4-Dihydroxybenzaldehyde",
+  "formula": "C7H6O3",
+  "molgod_url": "https://molgod.org/molecule/139-85-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24126267",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3%2C4-Dihydroxybenzaldehyde-3D-molecular-model-engraved-CAS-139-85-5.stl",
+  "pubchem_cid": 8768,
+  "sha256": "5caee02b177397446b521d068e05daa3b006cfbef0526d0413a01e644ac336d2",
+  "license": "CC-BY-SA-4.0"
+}

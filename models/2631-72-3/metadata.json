@@ -1,0 +1,11 @@
+{
+  "cas": "2631-72-3",
+  "name": "2-Bromo-1-(2,4-dichlorophenyl)ethan-1-one",
+  "formula": "C8H5BrCl2O",
+  "molgod_url": "https://molgod.org/molecule/2631-72-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24126368",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Bromo-1-%282%2C4-dichlorophenyl%29ethan-1-one-3D-molecular-model-engraved-CAS-2631-72-3.stl",
+  "pubchem_cid": 75828,
+  "sha256": "31454ee623363d0023c88e5ba40c582231792fec9aa888bc950c28632019a921",
+  "license": "CC-BY-SA-4.0"
+}
